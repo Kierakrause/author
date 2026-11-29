@@ -39,68 +39,74 @@ html {
 body
 {
     background-color:#ffffff;
-    margin:0px;
-    padding:0px;
+    margin:0;
+    padding:0;
     overflow-x:hidden;
     overflow-y:hidden;
 }
+/* main header, displays site title*/
 header
 {
-    width:84.25%;
-    height:10%;
+    width:80%;
+    height:5rem;
     float:right;
+    margin-right:2%;
     margin-bottom:2%;
     margin-top:1%;
     color:#630;    
-    background-color:#fff;
-    /* border-bottom:2px dashed #ccc; */
+    background-color:#ddd;
 }
+/* top brown bar*/
 #headerBar
 {
     width:80%;
-    height:9%;
+    height:5rem;
     background-color:#630;
     float:right;
     margin-right:2.125%;
     margin-left:2.125%;
     padding-top:1%;
     text-align:center;
-    border-radius:1%;
+    border-radius:10px;
     color:#fff;
 }
+/*second brown bar*/
 #headerBar2
 {
     width:80%;
-    height:9%;
+    height:5rem;
     background-color:#630;
     float:right;
     margin-right:2.125%;
     margin-left:2.125%;
     padding-top:1%;
     text-align:center;
-    border-radius:1%;
+    border-radius:10px;
     color:#fff;
 }
+/* navigation menu*/
 nav
 {
     background-color:#630;
-    height:95%;
+    height:94%;
     width:13.5%;
     margin-top:1%;
-    border-radius:1%;
+    border-radius:10px;
     margin-left:0.5%;
     margin-bottom:1%;
     float:left;
     position:fixed;
     padding-left:1%;
-    padding-top:3%;
+    padding-top:2%;
 }
+/*list that holds the navigation links*/
 ul
 {
     list-style-type: none;
     margin: 0;
     padding: 0;
 }
+/*nav icons*/
 li img
 {
     height: 5%;
@@ -110,7 +116,7 @@ nav a
     text-decoration:none;
     color:#fff;
     font-family:Pristina;
-    font-size:2.5rem;
+    font-size:1.5rem;
 }
 p
 {
@@ -121,6 +127,7 @@ p a
     font-family:Candara;
     color:#630;
 }
+/* holds images and text - top of the page*/
 #sec1
 {
     background-color:#fff;
@@ -134,10 +141,22 @@ p a
 }
 #sec1 > p
 {
-    margin-left: 31%;
+    margin-left: 25%;
     font-family:Candara;
-    font-size:1.2rem;
+    font-size:1.1rem;
 }
+/*Main picture of Kiera - Index page*/
+#imgPortrait
+{
+    background-color:#222;
+    max-height:95%;
+    max-width:30%;
+    float:left;
+    border: solid, 5px, #963;
+    border-radius:10px;
+    margin-right:5%;
+}
+/* holds images and text - middle or bottom of the page*/
 #sec2
 {
     background-color:#fff;
@@ -146,8 +165,9 @@ p a
     float:right;
     margin-right:2.125%;
     margin-left:2.125%;
-    padding:1% 3% 1% 3%;
+    padding:1% 2% 1% 2%;
 }
+/* holds images and text - bottom of the page*/
 #sec3
 {
     background-color:#fff;
@@ -158,39 +178,53 @@ p a
     margin-left:2.125%;
     padding:1% 3% 1% 3%;
 }
+/* Scarred cover - behaves as a link - Index Page */
 #cover1
 {
     width:23%;
     margin-left:20%;
-    border: solid, 1%, #963;
-    border-radius:1%;
+    border: solid, 5px, #963;
+    border-radius:10px;
 }
+/* Assassin cover - behaves as a link - Index Page */
 #cover2
 {
     width:23%;
     margin-left:11%;
-    border: solid, 1%, #963;
-    border-radius:1%;
+    border: solid, 5px, #963;
+    border-radius:10px;
 }
-#bigCover1
+/* main image for Scarred cover - Books Page */
+#imgScarred
 {
     background-color:#fff;
     width:23%;
     float:right;
-    border: solid, 0.75%, #963;
-    border-radius:0.75%;
+    border: solid, 5px, #963;
+    border-radius:10px;
     margin-left:0.5%;
 }
-#bigCover2
+/* main image for Assassin cover - Books Page*/
+#imgAssassin
 {
     background-color:#fff;
     width:20%;
     float:left;
-    border: solid, 0.75%, #963;
-    border-radius:0.75%;
+    border: solid, 5px, #963;
+    border-radius:10px;
     margin-right:0.5%;
     margin-left:0;
 }
+/* main image for A Thousand Tiny Dreams cover - Books Page*/
+#imgATTD 
+{
+    background-color:#fff;
+    height:97%;
+    float:left;
+    border: solid, 5px, #963;
+    border-radius: 10px;
+}
+/* section 2 text specifications and p element positioning*/
 #sec2 > p
 {
     font-family:Candara;
@@ -201,6 +235,7 @@ p a
     max-height:80%;
     margin-top:2%;
 }
+/* section 3 text specifications and p element positioning*/
 #sec3 > p
 {
     font-family:Candara;
@@ -211,46 +246,17 @@ p a
     max-height:80%;
     margin-top:2%;
 }
-#ATTD 
-{
-    background-color:#fff;
-    height:97%;
-    width:24.6%;
-    float:left;
-    border: solid, 1%, #963;
-    border-radius:1%;
-}
-#ATTD img
-{
-    width:100%;
-    max-height:100%;
-}
-#portrait
-{
-    background-color:#222;
-    height:98%;
-    width:fit-content;
-    float:left;
-    border: solid, 1%, #963;
-    border-radius:1%;
-}
-#portrait > img
-{
-    height:100%;
-}
-#instagram
+/* Screenshot of Kiera's instagram - Contact Page*/
+#imgInstagram
 {
     background-color:#fff;
     height:100%;
     width:fit-content;
     float:right;
-    border: solid, 1%, #963;
-    border-radius:1%;
+    border: solid, 5px, #963;
+    border-radius:10px;
 }
-#instagram > img
-{
-    height:100%;
-}
+/* section containing everything on the contact page */
 #contact
 {
     background-color:#fff;
@@ -262,6 +268,7 @@ p a
     margin-right:2.125%;
     margin-left:2.125%;
 }
+/* contact form - made using formspree*/
 form
 {
     width:50%;
@@ -283,21 +290,11 @@ button
     color:#fff;
     height:5%;
     width:5%;
-    border-radius:0.5%;
+    border-radius:5px;
     font-size:2.5rem;
 }
-/* footer
-{
-    background-color:#630;
-    height:7%;
-    width:80%;
-    float:right;
-    margin-right:2.125%;
-    margin-left:2.125%;
-    border-radius:1%;
-    margin-bottom:0.5%;
 
-} */
+/* header font - pristina*/
 .pristinaHdr
 {
     font-family: Pristina;
