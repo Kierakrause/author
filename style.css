@@ -54,7 +54,7 @@ header
     margin-bottom:2%;
     margin-top:1%;
     color:#630;    
-    background-color:#ddd;
+    background-color:#fff;
 }
 /* top brown bar*/
 #headerBar
@@ -89,14 +89,14 @@ nav
 {
     background-color:#630;
     height:94%;
-    width:13.5%;
+    width:12.5%;
     margin-top:1%;
     border-radius:10px;
     margin-left:0.5%;
     margin-bottom:1%;
     float:left;
     position:fixed;
-    padding-left:1%;
+    padding-left:2%;
     padding-top:2%;
 }
 /*list that holds the navigation links*/
@@ -106,17 +106,21 @@ ul
     margin: 0;
     padding: 0;
 }
+li
+{
+    margin-bottom:10%;
+}
 /*nav icons*/
 li img
 {
-    height: 5%;
+    height: 4%;
 }
 nav a
 {
     text-decoration:none;
     color:#fff;
     font-family:Pristina;
-    font-size:1.5rem;
+    font-size:1.7rem;
 }
 p
 {
@@ -172,11 +176,11 @@ p a
 {
     background-color:#fff;
     width:74%;
-    height:52%;
+    height:58%;
     float:right;
-    margin-right:2.125%;
     margin-left:2.125%;
-    padding:1% 3% 1% 3%;
+    margin-right:2.125%;
+    padding:1% 2% 1% 2%;
 }
 /* Scarred cover - behaves as a link - Index Page */
 #cover1
@@ -198,7 +202,8 @@ p a
 #imgScarred
 {
     background-color:#fff;
-    width:23%;
+    max-width:23%;
+    max-height:95%;
     float:right;
     border: solid, 5px, #963;
     border-radius:10px;
@@ -208,7 +213,8 @@ p a
 #imgAssassin
 {
     background-color:#fff;
-    width:20%;
+    max-height:95%;
+    max-width:20%;
     float:left;
     border: solid, 5px, #963;
     border-radius:10px;
@@ -219,7 +225,9 @@ p a
 #imgATTD 
 {
     background-color:#fff;
-    height:97%;
+    max-height:97%;
+    max-width:35%;
+    margin-right:5%;
     float:left;
     border: solid, 5px, #963;
     border-radius: 10px;
@@ -228,30 +236,27 @@ p a
 #sec2 > p
 {
     font-family:Candara;
-    font-size:1.2rem;
+    font-size:1.1rem;
     float:left;
-    margin:0;
-    max-width:50%;
-    max-height:80%;
+    max-width:40%;
     margin-top:2%;
+    margin-left:1%;
 }
 /* section 3 text specifications and p element positioning*/
 #sec3 > p
 {
+    max-width:45%;
     font-family:Candara;
-    font-size:1.2rem;
+    font-size:1.1rem;
     float:right;
-    margin:0;
-    max-width:55%;
-    max-height:80%;
     margin-top:2%;
+    margin-right:10%;
 }
 /* Screenshot of Kiera's instagram - Contact Page*/
 #imgInstagram
 {
     background-color:#fff;
-    height:100%;
-    width:fit-content;
+    max-width:40%;
     float:right;
     border: solid, 5px, #963;
     border-radius:10px;
@@ -289,9 +294,9 @@ button
     font-family: Candara;
     color:#fff;
     height:5%;
-    width:5%;
+    width:20%;
     border-radius:5px;
-    font-size:2.5rem;
+    font-size:1rem;
 }
 
 /* header font - pristina*/
